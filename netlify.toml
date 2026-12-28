@@ -1,0 +1,7 @@
+# Netlify publishes only when this command succeeds, so a change that fails the checks never goes live.
+[build]
+  command = "npm test"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
